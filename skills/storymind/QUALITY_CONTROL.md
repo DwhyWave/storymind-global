@@ -97,6 +97,23 @@ Check factual representation, consent and privacy, copyrighted expression, harmf
 | Technical feasibility | | | |
 | Production readiness | | | |
 
+## 13. Animation-specific hard checks
+
+For animation projects, consult `ANIMATION_PRODUCTION_RULES.md` and verify:
+- [ ] Modular character rig and asset variants are documented; unbuilt catalog items are marked NOT YET BUILT.
+- [ ] Canonical environment and four lighting presets are defined where applicable.
+- [ ] User approved the script before production.
+- [ ] Stable voice identity and performance direction are maintained per character.
+- [ ] Full interrupted dialogue was generated before editorial cuts.
+- [ ] Sentence-by-sentence shot plan exists; shots are at least 3 seconds by default or have a justified exception.
+- [ ] Natural secondary motion and listener eyelines/reactions are present.
+- [ ] No mesh intersections, wall penetration, floating seats/feet/props, or face obstruction.
+- [ ] Props are recognizable and contact/grip is plausible.
+- [ ] SFX match visible actions and do not mask dialogue; music is below speech.
+- [ ] Speaker subtitle colors are consistent and subtitles avoid faces.
+- [ ] Multiple preview images from every scene were reviewed before final rendering.
+- [ ] Internal review was completed and prior versions were retained.
+
 ## 13. Approval gate
 - PASS only when all critical categories pass.
 - REVISE when material weaknesses can be corrected.
