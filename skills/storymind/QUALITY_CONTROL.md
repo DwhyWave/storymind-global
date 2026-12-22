@@ -1,6 +1,6 @@
 # STORYMIND — PRODUCTION QUALITY CONTROL SYSTEM
 
-**Version: 1.3.1**
+**Version: 1.4.0**
 
 ## 1. Status definitions
 - **PASS:** meets the required standard; no critical unresolved issue.
