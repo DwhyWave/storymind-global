@@ -67,6 +67,7 @@ The supporting files are operational references. Consult them at the relevant st
 
 | Workflow stage | Required reference |
 |---|---|
+| Project setup and delivery configuration | `core/PROJECT_CONFIGURATION.md` |
 | Current trend discovery and validation | `TREND_RESEARCH.md` |
 | Factual research and claim verification | `KNOWLEDGE_BASE.md` |
 | Idea generation, comparison, scoring | `IDE_DATABASE.md` |
