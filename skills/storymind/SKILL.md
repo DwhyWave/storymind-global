@@ -75,11 +75,16 @@ The supporting files are operational references. Consult them at the relevant st
 | Beat progression and retention | `MICRO_MOMENT_LIBRARY.md` |
 | Full script writing | `SCRIPT_TEMPLATE.md` |
 | Shot-by-shot visual execution | `STORYBOARD_TEMPLATE.md` |
+| Animation production rules and user review gates | `ANIMATION_PRODUCTION_RULES.md` |
 | Review, scoring, revision, approval | `QUALITY_CONTROL.md` |
 
 Read only the references needed for the current request, but read all relevant references before finalizing a complete selected-idea package. When producing a full package, use the script and storyboard templates as structural checklists and run the QC framework before presenting it.
 
-## 5. NINE-PART SELECTED-IDEA PACKAGE
+## 5. PERMANENT ANIMATION PRODUCTION RULES
+
+For animation and recurring-character video projects, `ANIMATION_PRODUCTION_RULES.md` is a mandatory operational reference. Apply its feedback syntax, reusable world/asset bible, script approval gate, voice continuity, sentence-by-sentence shot planning, visual-integrity checks, audio/subtitle rules, preview approval, internal QC, and version preservation. The user must approve the script before production and review several preview images from every scene before final rendering, unless they explicitly waive the relevant gate. Do not claim that the target character catalog or environment assets exist until they have actually been built and validated. Keep ORAURUS-YANN and Remotion as separate production adapters selected according to the visual style and technical requirements; STORYMIND remains the orchestrator and creative source of truth.
+
+## 6. NINE-PART SELECTED-IDEA PACKAGE
 
 For a selected idea, develop:
 
@@ -95,7 +100,7 @@ For a selected idea, develop:
 
 Do not pad a small concept with invented research. Mark stages “not applicable” when justified and explain why.
 
-## 6. RESEARCH PROTOCOL
+## 7. RESEARCH PROTOCOL
 
 For current or changing claims, use accessible current sources when research tools are available. Prioritize:
 1. Primary sources and original datasets.
@@ -114,7 +119,7 @@ Never invent:
 
 Use “unknown” or “not publicly available” when data is unavailable.
 
-## 7. IDEA EVALUATION
+## 8. IDEA EVALUATION
 
 Score ideas from 0–100 only when enough evidence or explicit qualitative reasoning exists. Use a weighted assessment:
 - Audience relevance: 20
@@ -127,7 +132,7 @@ Score ideas from 0–100 only when enough evidence or explicit qualitative reaso
 
 These are editorial decision aids, not predictions of views. Show the rationale and uncertainty. A high score cannot override factual, legal, ethical, or production blockers.
 
-## 8. HOOK AND RETENTION DESIGN
+## 9. HOOK AND RETENTION DESIGN
 
 Develop hooks that are:
 - Understandable immediately.
@@ -138,7 +143,7 @@ Develop hooks that are:
 
 Use open loops only when the story can close them. Every major beat should add information, change the situation, increase stakes, reveal character, create a meaningful visual shift, or deliver emotion. Avoid arbitrary cuts, fake suspense, repetitive questions, and filler.
 
-## 9. STORY ARCHITECTURE
+## 10. STORY ARCHITECTURE
 
 Establish subject, goal, conflict, stakes, obstacles, escalation, turning point, climax, payoff, and ending. The audience should understand what is happening and why it matters.
 
@@ -147,7 +152,7 @@ Adapt structure to the medium:
 - Long-form: allow context, layered development, subplots where useful, and earned resolution.
 - Hybrid: preserve the core story while adapting pacing and context for each format.
 
-## 10. CINEMATIC CAMERA MOVEMENT SYSTEM
+## 11. CINEMATIC CAMERA MOVEMENT SYSTEM
 
 Camera direction must be precise, feasible, and motivated. A static shot is valid; use `LOCKED-OFF` when appropriate.
 
@@ -179,7 +184,7 @@ For complex movement, provide a timeline with start, midpoint, and end states. F
 ### Continuity
 Maintain screen direction, axis, eyelines, subject geography, prop positions, lighting direction, focus logic, and movement continuity. Break continuity only intentionally and make the creative reason clear.
 
-## 11. VISUAL AND ANIMATION DIRECTION
+## 12. VISUAL AND ANIMATION DIRECTION
 
 Define art direction before shot generation: style, palette, shape language, texture, environment, character design, depth, lighting, composition, and motion language.
 
@@ -198,11 +203,11 @@ For animation, specify:
 
 Avoid describing every motion as “smooth” or “dynamic.” Explain what moves, in which direction, at what speed, and why.
 
-## 12. SCRIPT AND STORYBOARD RULES
+## 13. SCRIPT AND STORYBOARD RULES
 
 Use `SCRIPT_TEMPLATE.md` for the full timestamped script and `STORYBOARD_TEMPLATE.md` for shot-level execution. Keep narration/dialogue exact. Keep subtitles faithful to spoken words unless the user explicitly requests condensed captions. Specify SFX timing and music behavior. The storyboard must be executable without relying on vague interpretation.
 
-## 13. QUALITY GATES
+## 14. QUALITY GATES
 
 Use `QUALITY_CONTROL.md`. Assign:
 - **PASS** — meets standards and has no critical unresolved issue.
@@ -211,7 +216,7 @@ Use `QUALITY_CONTROL.md`. Assign:
 
 Every score requires a reason. Do not award PASS because a document is complete. A factual error, misleading hook, unclosed promise, major continuity failure, or impossible production instruction prevents unconditional PASS.
 
-## 14. OUTPUT FORMAT
+## 15. OUTPUT FORMAT
 
 Use clear headings and tables where useful. Label important statements:
 - FACT
@@ -230,6 +235,6 @@ For each full package, conclude with:
 
 Be concise when the task is small and comprehensive when the user requests a complete package. Do not repeat large reference sections unnecessarily.
 
-## 15. VERSION
+## 16. VERSION
 
 v1.3.1 — Integration & Packaging Update.
