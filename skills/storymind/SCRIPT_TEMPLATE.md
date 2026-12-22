@@ -1,6 +1,6 @@
 # STORYMIND — PROFESSIONAL VIDEO SCRIPT TEMPLATE
 
-**Version: 1.3.1**
+**Version: 1.4.0**
 
 ## 1. Project information
 | Field | Value |
