@@ -1,0 +1,21 @@
+{
+  "name": "storymind",
+  "version": "1.3.1",
+  "description": "Global creative intelligence for trend research, reference-video analysis, original storytelling, hook engineering, scripts, cinematic storyboards, and production quality control.",
+  "author": {
+    "name": "DwhyWave",
+    "url": "https://github.com/DwhyWave"
+  },
+  "repository": "https://github.com/DwhyWave/storymind-global",
+  "license": "MIT",
+  "keywords": [
+    "storytelling",
+    "video-production",
+    "trend-research",
+    "creative-intelligence",
+    "storyboard",
+    "hooks",
+    "short-form-video",
+    "long-form-video"
+  ]
+}
