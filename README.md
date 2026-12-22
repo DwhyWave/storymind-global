@@ -1,122 +1,251 @@
 # STORYMIND
-### Global Viral Research, Creative Intelligence & Video Production Engine
+## Global Viral Research, Creative Intelligence & Video Production Engine
 
 **Discover Worldwide. Research Deeply. Create Strategically. Produce Better Stories.**
 
-STORYMIND is a research-driven creative intelligence system designed to discover global content opportunities, investigate emerging trends, analyze successful video storytelling, and transform selected ideas into structured, production-ready video projects.
-
-Built for creators, storytellers, researchers, and video production teams working across different niches, platforms, languages, and markets.
-
----
+Version: 1.3.0
 
 ## Overview
 
-STORYMIND combines global trend research, creative strategy, storytelling architecture, and production planning into one integrated workflow.
+STORYMIND is a global, all-niche research and video-development engine designed to transform content opportunities into original, evidence-based, production-ready video concepts.
 
-It goes beyond generating content ideas. Every selected concept is developed through research, factual validation, narrative engineering, scriptwriting, visual planning, and quality control.
+It combines global trend research, audience intelligence, reference video analysis, hook engineering, storytelling architecture, micro-moment design, scriptwriting, cinematic camera direction, storyboarding, and production quality control.
 
-**Global by default. All niches. Evidence-led creativity.**
+STORYMIND is designed to support creators, researchers, storytellers, video producers, and creative teams across multiple platforms, formats, languages, and visual styles.
+
+**Global by default. All niches. Evidence-led. Production-oriented.**
 
 ## Core Capabilities
 
-| Capability | Description |
-|---|---|
-| Global Trend Discovery | Identify worldwide trends, emerging signals, and content opportunities across markets and platforms. |
-| Viral Content Research | Investigate audience interests, creator approaches, competition, and available engagement evidence. |
-| Reference Video Analysis | Examine hooks, storytelling, visual structure, pacing, retention mechanics, and creative opportunities. |
-| Idea Development | Transform topics and research findings into differentiated original concepts. |
-| Knowledge Base | Build a factual foundation using traceable sources and verified information. |
-| Hook Engineering | Develop compelling openings and curiosity gaps connected to the story payoff. |
-| Storytelling Architecture | Design narrative structure, conflict, escalation, turning points, and resolution. |
-| Micro-Moment Engineering | Plan meaningful visual, informational, and emotional developments throughout the video. |
-| Scriptwriting | Generate complete, timestamped scripts with synchronized visual and audio direction. |
-| Cinematic Storyboarding | Translate scripts into detailed, production-ready shot descriptions. |
-| Quality Control | Evaluate accuracy, originality, storytelling, retention potential, continuity, and production readiness. |
+### 1. Global Trend Intelligence
+
+- Discover content opportunities worldwide.
+- Research across niches, platforms, countries, and languages.
+- Identify confirmed trends and emerging signals.
+- Separate regional trends from global opportunities.
+- Evaluate audience relevance and creative potential.
+- Identify competitors and content differentiation.
+
+### 2. Reference Video Forensics
+
+Analyze accessible reference videos to understand:
+
+- First-frame hooks.
+- Opening mechanics.
+- Curiosity gaps.
+- Story structure.
+- Micro-moments.
+- Emotional progression.
+- Retention techniques.
+- Camera language.
+- Visual storytelling.
+- Audio and sound design.
+- Climax and payoff.
+
+The goal is to extract transferable creative principles, not copy another creator's expression.
+
+### 3. Creative Idea Development
+
+Transform a topic, trend, or initial concept into an original video idea.
+
+Includes:
+
+- Premise development.
+- Audience definition.
+- Story objectives.
+- Conflict and stakes.
+- Visual identity.
+- Differentiation.
+- Platform and format recommendations.
+- Production feasibility.
+
+### 4. Hook and Retention Engineering
+
+Develop multiple hook alternatives and design a coherent retention structure.
+
+Includes:
+
+- First-frame strategy.
+- First-three-second breakdown.
+- Curiosity-gap engineering.
+- Open-loop design.
+- Micro-moment development.
+- Emotional escalation.
+- Climax and payoff.
+
+### 5. Storytelling and Scriptwriting
+
+Create complete, timestamped scripts with synchronized:
+
+- Voice-over.
+- Dialogue.
+- Visual actions.
+- Character behavior.
+- Camera direction.
+- Sound effects.
+- Music.
+- Subtitles.
+- Narrative purpose.
+
+### 6. Cinematic Camera Movement System
+
+STORYMIND v1.3.0 introduces a structured camera-direction framework for live-action, cinematic production, motion graphics, 2D animation, and 3D animation.
+
+Supported camera techniques include:
+
+- Dolly In / Out.
+- Tracking and Follow Shots.
+- Lateral Tracking.
+- Orbit / Arc.
+- Crane / Jib.
+- Pan and Tilt.
+- Handheld and Gimbal.
+- Whip Pan.
+- Zoom.
+- Rack Focus.
+- Focus Pull.
+- Dolly Zoom.
+- 2D Pan and Push-In.
+- Parallax and Multi-Plane.
+- Virtual Tracking and Orbit.
+- Motion-Graphic Camera.
+
+Every applicable shot can define:
+
+- Starting camera position.
+- Shot size.
+- Camera angle and height.
+- Movement type.
+- Direction and path.
+- Speed and duration.
+- Subject tracking.
+- Focus behavior.
+- Ending position.
+- Narrative purpose.
+
+Camera movement must support storytelling rather than exist as decoration.
+
+### 7. Cinematic Storyboarding
+
+Convert scripts into detailed production-ready shot lists.
+
+Includes:
+
+- Scene-by-scene breakdown.
+- Shot timing and duration.
+- Character and environment direction.
+- Camera movement.
+- Composition.
+- Lighting.
+- Animation.
+- Focus.
+- Transitions.
+- Audio and subtitles.
+- Production prompts.
+- Continuity requirements.
+
+### 8. Production Quality Control
+
+Evaluate the complete creative package through structured quality checks.
+
+Includes:
+
+- Research accuracy.
+- Originality.
+- Hook effectiveness.
+- Story clarity.
+- Script completeness.
+- Camera direction.
+- Camera continuity.
+- Animation quality.
+- Visual consistency.
+- Audio and subtitles.
+- Technical feasibility.
+- Production readiness.
+
+STORYMIND uses PASS, REVISE, and BLOCKED statuses.
 
 ## Integrated Workflow
 
-STORYMIND follows a structured development process:
+STORYMIND follows a structured creative-development process:
 
-1. **Creative Discovery** — Establish the user's creative direction, niche, format, and visual preferences.
-2. **Global Trend Discovery** — Research opportunities across countries, languages, platforms, and niches.
-3. **Idea Selection** — Present researched concepts for user approval.
-4. **Trend Research** — Validate relevance, audience context, competition, and available evidence.
-5. **Idea Development** — Establish the original concept, target audience, and creative direction.
-6. **Knowledge Base** — Build the factual and contextual foundation.
-7. **Hook Engineering** — Design and evaluate alternative opening strategies.
-8. **Storytelling Architecture** — Build the complete narrative structure.
-9. **Micro-Moment Engineering** — Map meaningful developments throughout the story.
-10. **Full Script** — Write the complete timestamped production script.
-11. **Cinematic Storyboard** — Specify every shot, action, camera, environment, and transition.
-12. **Quality Control** — Audit the complete package before production.
+1. **Creative Discovery** — Establish the user's creative direction.
+2. **Global Research** — Discover opportunities and validate evidence.
+3. **Idea Shortlist** — Develop and compare candidate concepts.
+4. **Idea Selection** — Establish the approved creative direction.
+5. **Trend Research** — Investigate the topic and audience.
+6. **Idea Development** — Build the original concept.
+7. **Knowledge Base** — Establish factual foundations.
+8. **Hook Engineering** — Design alternative openings.
+9. **Storytelling Architecture** — Build the narrative.
+10. **Micro-Moment Engineering** — Design meaningful developments.
+11. **Full Script** — Write the complete timestamped script.
+12. **Cinematic Storyboard** — Translate the script into shot-level instructions.
+13. **Quality Control** — Audit the complete package.
+14. **Production Handoff** — Prepare actionable production instructions.
 
-Every selected idea receives nine mandatory development deliverables:
-
-- Trend Research
-- Idea Development
-- Knowledge Base
-- Hook Engineering
-- Storytelling Architecture
-- Micro-Moment Engineering
-- Full Script
-- Cinematic Storyboard
-- Quality Control
+Not every request requires every stage. STORYMIND selects the appropriate workflow while preserving the mandatory nine-part development package for selected ideas.
 
 ## Global Research Scope
 
-STORYMIND is not restricted to a single country or language.
+STORYMIND does not restrict research to a single country or language.
 
 Research can cover:
 
-- Worldwide content opportunities
-- Regional and country-specific trends
-- Local audience interests
-- YouTube Shorts
-- TikTok
-- Instagram Reels
-- Facebook Reels
-- X and other accessible public platforms
+- Worldwide opportunities.
+- Regional trends.
+- Country-specific topics.
+- Local audience interests.
+- Multilingual communities.
+- Cross-platform content patterns.
+- Cultural and localization considerations.
 
-Research findings are classified as:
+Trend findings are classified as:
 
-- Confirmed Current Trend
-- Emerging Signal
-- Regional / Local Trend
-- Evergreen Opportunity
-- Creative Hypothesis
+- Confirmed Current Trend.
+- Emerging Signal.
+- Regional / Local Trend.
+- Evergreen Opportunity.
+- Creative Hypothesis.
 
-STORYMIND distinguishes verified facts, observations, interpretations, assumptions, and creative recommendations. It does not fabricate engagement metrics or guarantee virality.
+Research claims must be supported by accessible evidence. Unavailable information and research limitations must be disclosed.
 
 ## Supported Content Niches
 
-STORYMIND supports a broad range of creative categories, including:
+- Animals and wildlife.
+- Science and education.
+- Technology and AI.
+- History and culture.
+- Sports and gaming.
+- Entertainment and film.
+- Music and food.
+- Travel and architecture.
+- Engineering and automotive.
+- Construction and industrial content.
+- Lifestyle and comedy.
+- Mysteries and human-interest stories.
+- Business and finance.
+- Health and environment.
+- News and emerging topics.
 
-- Science and Education
-- Animals and Nature
-- Technology and Artificial Intelligence
-- History and Culture
-- Engineering and Automotive
-- Construction and Architecture
-- Animation and Motion Graphics
-- Gaming and Entertainment
-- Film and Storytelling
-- Comedy and Human-Interest Stories
-- Food, Travel, and Lifestyle
-- Business, Finance, and Environment
-- Other emerging content categories
+## Supported Formats and Visual Directions
 
-## Visual and Production Directions
+### Content formats
 
-STORYMIND can develop production plans for:
+- Short-form video.
+- Long-form video.
+- Both short-form and long-form.
 
-- Motion Graphics
-- 2D Animation
-- 3D Animation
-- Documentary / Cinematic
-- Realistic / Live Action
-- Hybrid Visual Storytelling
+### Visual directions
 
-Production specifications are adapted to the selected platform, format, concept, and creative direction.
+- Motion Graphics.
+- 2D Animation.
+- 3D Animation.
+- Documentary / Cinematic.
+- Realistic / Live Action.
+- Flexible, concept-driven visual direction.
+
+Camera and production instructions are adapted to the selected medium.
 
 ## Plugin Structure
 
@@ -139,57 +268,95 @@ STORYMIND/
         └── QUALITY_CONTROL.md
 ```
 
-### Core and Supporting Files
+## Core and Supporting Files
 
 | File | Purpose |
 |---|---|
-| `SKILL.md` | Main instructions, interaction workflow, and operating modes. |
-| `KNOWLEDGE_BASE.md` | Research and factual foundation. |
-| `TREND_RESEARCH.md` | Global trend investigation framework. |
-| `IDE_DATABASE.md` | Content opportunity and idea development reference. |
-| `HOOK_LIBRARY.md` | Hook patterns and opening strategies. |
-| `STORYTELLING_REFERENCE.md` | Narrative structures and storytelling principles. |
-| `MICRO_MOMENT_LIBRARY.md` | Retention-oriented narrative developments. |
-| `SCRIPT_TEMPLATE.md` | Scriptwriting structure and templates. |
-| `STORYBOARD_TEMPLATE.md` | Cinematic shot-planning templates. |
-| `QUALITY_CONTROL.md` | Quality evaluation and production readiness standards. |
+| SKILL.md | Main operating instructions and integrated workflow |
+| KNOWLEDGE_BASE.md | Research and factual reference framework |
+| TREND_RESEARCH.md | Global trend research methods |
+| IDE_DATABASE.md | Creative idea organization |
+| HOOK_LIBRARY.md | Hook patterns and examples |
+| STORYTELLING_REFERENCE.md | Narrative principles and structures |
+| MICRO_MOMENT_LIBRARY.md | Micro-moment and retention references |
+| SCRIPT_TEMPLATE.md | Timestamped script production template |
+| STORYBOARD_TEMPLATE.md | Cinematic shot and camera-direction template |
+| QUALITY_CONTROL.md | Quality assurance and production audit |
 
 ## Installation
 
-STORYMIND is distributed as a Claude plugin package.
+Install STORYMIND using the supported Claude plugin installation workflow.
 
-1. Download the latest release ZIP.
-2. Open Claude's supported plugin installation interface.
-3. Upload the plugin package using the supported installation flow.
-4. Enable STORYMIND.
-5. Start a conversation and initiate creative discovery.
+For repository-based installation, use the GitHub repository containing the complete plugin structure.
 
-Installation interfaces may differ between Claude products. Follow the upload method supported by your Claude environment.
+Repository:
+
+`https://github.com/`
+
+Replace this placeholder with your actual repository URL before publishing this README.
 
 ## Getting Started
 
-After activation, start with a simple request:
+Activate STORYMIND and begin with a creative direction.
 
-> I want to discover global viral content opportunities. Help me find promising ideas and develop the best one into a complete video production package.
+Example requests:
 
-Alternatively, provide a niche, topic, reference video, or original concept.
+**Global discovery**
+> Discover promising global video ideas across different niches and platforms.
 
-STORYMIND will guide the workflow from discovery to production planning.
+**Niche exploration**
+> Research emerging opportunities in engineering and technology content.
 
-## Research Principles
+**Reference analysis**
+> Analyze this video deeply. Identify its hook, storytelling, camera movement, and retention mechanics.
 
-STORYMIND follows these standards:
+**Original story**
+> Develop an original 2D animated short-form story about an unexpected discovery.
 
-- Evidence before assumptions.
+**Full development**
+> Develop this selected idea using the complete nine-part STORYMIND workflow.
+
+**Camera direction**
+> Create a detailed cinematic storyboard with precise camera movements, camera continuity, character animation, and sound design.
+
+## Research and Production Principles
+
+STORYMIND follows these principles:
+
+- Evidence over assumptions.
 - Originality over imitation.
+- Story over visual decoration.
+- Camera movement with narrative purpose.
 - Accuracy over sensationalism.
-- Global perspective over geographic limitations.
-- Storytelling over unnecessary visual effects.
-- Production clarity over generic creative instructions.
-- Quality assessment over unsupported performance predictions.
+- Clear production instructions over vague descriptions.
+- Quality control before production approval.
 
-**STORYMIND does not guarantee views, reach, or virality. It provides a structured, evidence-led approach to improving creative decisions and production quality.**
+STORYMIND does not guarantee views, reach, or virality. Research limitations, uncertain claims, and technical constraints must be communicated transparently.
+
+## Version History
+
+### v1.3.0
+
+- Added Cinematic Camera Movement System.
+- Expanded camera vocabulary for physical and virtual production.
+- Added mandatory camera parameters for storyboard shots.
+- Added camera movement timeline.
+- Added camera continuity standards.
+- Integrated camera direction into scripts and production handoff.
+- Expanded storyboard production templates.
+- Added dedicated camera quality-control checks.
+- Improved production readiness evaluation.
+
+### v1.2.0
+
+- Introduced global all-niche research framework.
+- Added mandatory creative discovery interaction.
+- Added five operating modes.
+- Established nine-part selected-idea development workflow.
+- Added trend research, hook engineering, storytelling, micro-moments, scripts, storyboards, and quality control.
 
 ---
 
-**STORYMIND — Discover Worldwide. Build Better Stories. Create With Purpose.**
+**STORYMIND — Global Creative Intelligence**
+
+Discover worldwide. Validate with evidence. Build better stories. Direct every shot with purpose.
