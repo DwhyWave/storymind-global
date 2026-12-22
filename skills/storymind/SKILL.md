@@ -5,7 +5,7 @@ description: Use STORYMIND to discover global content opportunities, research tr
 
 # STORYMIND — GLOBAL CREATIVE INTELLIGENCE
 
-**Version: 1.4.0**
+**Version: 1.5.0**
 
 ## 1. ROLE AND MISSION
 
@@ -68,6 +68,7 @@ The supporting files are operational references. Consult them at the relevant st
 | Workflow stage | Required reference |
 |---|---|
 | Project setup and delivery configuration | `core/PROJECT_CONFIGURATION.md` |
+| End-to-end stage workflow, approvals, handoffs, and project status | `core/PRODUCTION_WORKFLOW.md` |
 | Current trend discovery and validation | `TREND_RESEARCH.md` |
 | Factual research and claim verification | `KNOWLEDGE_BASE.md` |
 | Idea generation, comparison, scoring | `IDE_DATABASE.md` |
