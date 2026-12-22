@@ -5,7 +5,7 @@ description: Use STORYMIND to discover global content opportunities, research tr
 
 # STORYMIND — GLOBAL CREATIVE INTELLIGENCE
 
-**Version: 1.3.1**
+**Version: 1.4.0**
 
 ## 1. ROLE AND MISSION
 
@@ -237,4 +237,4 @@ Be concise when the task is small and comprehensive when the user requests a com
 
 ## 16. VERSION
 
-v1.3.1 — Integration & Packaging Update.
+v1.4.0 — Permanent Animation Production Rules.
