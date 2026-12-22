@@ -69,6 +69,14 @@ The supporting files are operational references. Consult them at the relevant st
 |---|---|
 | Project setup and delivery configuration | `core/PROJECT_CONFIGURATION.md` |
 | End-to-end stage workflow, approvals, handoffs, and project status | `core/PRODUCTION_WORKFLOW.md` |
+| Character, prop, spatial, temporal, and shot-to-shot continuity | `core/CONTINUITY_ENGINE.md` |
+| Character identity, model sheets, wardrobe, and performance | `core/CHARACTER_BIBLE.md` |
+| Locations, spatial maps, lighting, and environment continuity | `core/ENVIRONMENT_BIBLE.md` |
+| Tool capability verification and production adapter handoff | `core/PRODUCTION_ADAPTERS.md` |
+| Shot motion, camera paths, animation timing, and transitions | `core/MOTION_CAMERA_SYSTEM.md` |
+| Dialogue, voice, SFX, ambience, music, and subtitles | `core/AUDIO_ENGINEERING.md` |
+| Export settings, render validation, versioning, and delivery | `core/RENDER_DELIVERY.md` |
+| Production inspection, defect severity, regression, and release QA | `core/PRODUCTION_QC.md` |
 | Current trend discovery and validation | `TREND_RESEARCH.md` |
 | Factual research and claim verification | `KNOWLEDGE_BASE.md` |
 | Idea generation, comparison, scoring | `IDE_DATABASE.md` |
